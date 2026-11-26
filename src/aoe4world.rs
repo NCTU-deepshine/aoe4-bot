@@ -168,6 +168,8 @@ impl CivData {
             "tughlaq_dynasty" => "圖格魯克王朝(تغلق شاهیان)".to_string(),
             "sengoku_daimyo" => "戦国大名".to_string(),
             "jin_dynasty" => "金朝".to_string(),
+            "vikings" => "維京人(Víkingar)".to_string(),
+            "scots" => "蘇格蘭人(Albannaich)".to_string(),
             _ => self.civilization.replace("_", " "),
         }
     }
